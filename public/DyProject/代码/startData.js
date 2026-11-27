@@ -97,7 +97,8 @@ var resourceFiles = [
     "柠檬壁纸的下载按钮.cv",
     "寻找性格趣测君图标.cv",
     "快手的关闭按钮.cv",
-    "抖音的关闭按钮.cv"
+    "抖音的关闭按钮.cv",
+    "寻找抖音的搜索按钮.cv"
 ]
 print.log("开始下载资源")
 for(var i=0;i<resourceFiles.length;i++){
